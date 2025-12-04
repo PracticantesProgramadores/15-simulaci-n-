@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sopa de Letras: La Comunidad Eclesial y el Pueblo de Israel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Sopa de Letras: La Comunidad Eclesial y el Pueblo de Israel</h1>
+      <p class="sub">Encuentra las 15 palabras. Arrastra en línea recta para seleccionarlas.</p>
+    </header>
+    <main class="main">
+      <section class="board" id="board"></section>
+      <aside class="sidebar">
+        <h2>Palabras y pistas</h2>
+        <ul id="clues" class="clues"></ul>
+      </aside>
+    </main>
+    <footer class="footer">
+      <button id="reset">Reiniciar</button>
+      <div id="timer" class="timer">00:00</div>
+      <div id="status" class="status"></div>
+    </footer>
+  </div>
+  <div id="result-modal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="result-title"></h3>
+      <p id="result-details"></p>
+      <button id="play-again">Jugar de nuevo</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script src="enhancements.js"></script>
+</body>
+</html>
